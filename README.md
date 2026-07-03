@@ -6,7 +6,6 @@
 
 I'm an aspiring AI Engineer passionate about Machine Learning,
 Generative AI and Backend Development.
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=midouru&show_icons=true)
 Currently building:
 
 🛡️ HalluciShield
