@@ -1,16 +1,59 @@
-## Hi there 👋
+# Hi, I'm Mridul Tripathi 👋
 
-<!--
-**midouru/midouru** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE (Artificial Intelligence)
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an aspiring AI Engineer passionate about Machine Learning,
+Generative AI and Backend Development.
+
+Currently building:
+
+🛡️ HalluciShield
+An AI middleware that detects hallucinations in LLM outputs using:
+
+- Retrieval Augmented Generation (RAG)
+- ChromaDB
+- Vector Embeddings
+- Semantic Search
+- Claim Verification
+- Explainable AI
+
+## Tech Stack
+
+Languages
+- Python
+- C++
+- JavaScript
+- SQL
+
+AI / ML
+- Machine Learning
+- NLP
+- TF-IDF
+- Cosine Similarity
+- Prompt Engineering
+- LLM Applications
+- RAG
+
+Backend
+- Flask
+- Node.js
+- Express.js
+
+Database
+- MongoDB
+- SQL
+- ChromaDB
+
+Currently Learning
+- Advanced DSA
+- System Design
+- MLOps
+- Agentic AI
+
+Languages
+🇮🇳 English
+🇯🇵 Japanese (JLPT N4)
+
+Let's build useful AI.
