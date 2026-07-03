@@ -6,7 +6,7 @@
 
 I'm an aspiring AI Engineer passionate about Machine Learning,
 Generative AI and Backend Development.
-[![Mridul's GitHub stats](https://github-stats-extended.vercel.app/api?username=midouru)](https://github.com/stats-organization/github-stats-extended)
+
 
 
 Currently building:
@@ -49,10 +49,6 @@ Database
 - MongoDB
 - SQL
 - ChromaDB
-
-## 💻 Most Used Languages
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MridulTripathi&layout=compact&theme=github_dark)
 
 Currently Learning
 - Advanced DSA
