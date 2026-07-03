@@ -7,6 +7,8 @@
 I'm an aspiring AI Engineer passionate about Machine Learning,
 Generative AI and Backend Development.
 [![Mridul's GitHub stats](https://github-stats-extended.vercel.app/api?username=midouru)](https://github.com/stats-organization/github-stats-extended)
+
+
 Currently building:
 
 🛡️ HalluciShield
