@@ -22,7 +22,7 @@ An AI middleware that detects hallucinations in LLM outputs using:
 - Explainable AI
 
 
-https://github-stats-extended.vercel.app/api?username=midouru&theme=radical
+[![lol] https://github-stats-extended.vercel.app/api?username=midouru&theme=radical]
 ## Tech Stack
 
 Languages
