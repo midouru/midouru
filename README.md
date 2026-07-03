@@ -22,7 +22,7 @@ An AI middleware that detects hallucinations in LLM outputs using:
 - Explainable AI
 
 
-[![lol] https://github-stats-extended.vercel.app/api?username=midouru&theme=radical]
+
 ## Tech Stack
 
 Languages
@@ -49,6 +49,10 @@ Database
 - MongoDB
 - SQL
 - ChromaDB
+
+## 💻 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MridulTripathi&layout=compact&theme=github_dark)
 
 Currently Learning
 - Advanced DSA
